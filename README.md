@@ -6,7 +6,7 @@ Student: Meiyazhagan D
 
 Domain: AI & Data Intelligence
 
-Reporting Period: Week 1
+Reporting Period: Week 1 
 
 Objective
 
